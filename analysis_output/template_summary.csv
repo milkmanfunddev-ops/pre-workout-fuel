@@ -1,0 +1,119 @@
+name,phase,meal_type,timing_window,total_calories,total_carbs_g,total_protein_g,total_fat_g,total_sodium_mg,total_fluid_ml,digestion_speed
+Grapes (alone),before,top_up,< 30 min,104,27.3,1.1,0.2,3.0,122.0,fast
+Oatmeal + Blueberries,before,full_meal,1.5-3 hours,192,37.7,5.6,2.7,1.0,262.0,medium
+Pancakes + Eggs,before,full_meal,3-4 hours,545,71.8,16.1,20.7,518.0,90.0,slow
+Oatmeal + Dates + Honey,before,full_meal,1.5-3 hours,303,68.7,5.8,2.5,0.3,211.3,medium
+Oatmeal + Raisins,before,full_meal,1.5-3 hours,204,41.3,5.5,2.6,2.0,203.0,medium
+Oatmeal + Raisins + Brown Sugar,before,full_meal,1.5-3 hours,252,53.7,5.5,2.6,5.0,203.0,medium
+Bagel + Egg + Cheese,before,full_meal,3-4 hours,479,54.4,24.1,17.2,698.0,0.0,slow
+Oatmeal + Peaches,before,full_meal,1.5-3 hours,180,34.4,5.7,2.7,0.0,266.0,medium
+Granola Bar,before,snack,30-90 min,190,29.0,3.0,7.0,105.0,0.0,medium
+Oatmeal + Blueberries + Honey,before,full_meal,1.5-3 hours,256,55.0,5.7,2.7,2.0,266.0,medium
+Oatmeal + Banana + Almond Butter,before,full_meal,1.5-3 hours,353,57.0,9.7,11.9,37.0,288.0,slow
+Bagel + Butter + Honey,before,full_meal,1.5-3 hours,375,70.3,11.1,5.5,495.0,4.0,medium
+Oatmeal + Banana,before,full_meal,1.5-3 hours,255,54.0,6.3,2.9,1.0,288.0,medium
+Yogurt + Mixed Berries + Honey,before,full_meal,1.5-3 hours,248,43.2,9.1,5.0,174.0,264.0,medium
+Yogurt + Cereal,before,full_meal,1.5-3 hours,199,29.4,9.5,4.7,272.0,200.0,medium
+Toast + Avocado + Egg,before,full_meal,3-4 hours,237,18.0,8.9,14.8,196.0,37.0,slow
+Waffles + Syrup + Berries,before,full_meal,1.5-3 hours,329,66.1,4.5,6.3,429.0,90.0,medium
+Energy Gel + Water,before,top_up,< 30 min,100,25.0,0.0,0.0,55.0,20.0,fast
+Pancakes + Banana + Honey,before,full_meal,1.5-3 hours,519,88.3,11.4,14.4,454.0,172.0,medium
+Fig Bars + Banana,before,snack,30-90 min,305,65.0,4.3,6.4,121.0,96.0,fast
+White Rice + Soy Sauce + Egg,before,full_meal,1.5-3 hours,306,46.9,11.7,7.1,943.0,138.0,slow
+Toast + Egg,before,full_meal,3-4 hours,157,13.7,7.9,7.5,192.0,0.0,slow
+Crackers + Peanut Butter,before,snack,30-90 min,190,19.8,5.4,10.6,277.0,0.0,medium
+Toast + Nutella + Banana,before,full_meal,1.5-3 hours,271,50.7,4.1,7.2,139.0,88.0,medium
+Oatmeal + Banana + PB,before,full_meal,1.5-3 hours,349,57.6,9.9,11.1,74.0,288.0,slow
+Rice + Honey + Salt (DIY rice bar),before,snack,30-90 min,270,62.3,4.4,0.4,584.0,129.0,fast
+Banana + Honey,before,top_up,< 30 min,169,44.3,1.4,0.4,2.0,92.0,fast
+Toast + Jam,before,snack,30-90 min,122,26.5,1.9,0.8,136.0,6.0,fast
+Waffles + Syrup,before,full_meal,1.5-3 hours,294,57.6,4.0,6.0,428.0,30.0,medium
+Pancakes + Syrup + Blueberries,before,full_meal,1.5-3 hours,496,81.5,10.6,14.2,457.0,152.0,medium
+Yogurt + Banana + Honey,before,full_meal,1.5-3 hours,318,61.7,9.9,5.1,174.0,292.0,medium
+Honey + PB Wrap,before,full_meal,1.5-3 hours,298,44.9,7.3,11.7,405.0,4.0,medium
+Oatmeal + Banana + Honey,before,full_meal,1.5-3 hours,319,71.3,6.4,2.9,2.0,292.0,medium
+Bagel + PB&J,before,full_meal,1.5-3 hours,519,74.0,18.3,17.9,614.0,6.0,medium
+Cereal + Yogurt,before,full_meal,1.5-3 hours,249,41.4,10.5,4.7,372.0,200.0,medium
+Smoothie: Banana + Berries + Yogurt,before,full_meal,1.5-3 hours,215,44.2,6.1,3.1,88.0,248.0,medium
+Bagel + PB + Banana,before,full_meal,1.5-3 hours,474,83.6,15.9,10.1,536.0,88.0,medium
+Banana + Peanut Butter,before,snack,30-90 min,199,30.6,4.9,8.6,74.0,88.0,medium
+Toast + Nutella,before,snack,30-90 min,166,23.7,2.8,6.8,138.0,0.0,medium
+Chicken + Rice Wrap,before,full_meal,3-4 hours,383,46.5,31.8,6.7,395.0,62.5,slow
+Waffles + PB + Banana,before,full_meal,3-4 hours,389,61.4,8.9,14.6,498.0,108.0,slow
+Banana + Pretzels,before,snack,30-90 min,213,50.0,4.1,1.4,386.0,88.0,fast
+Granola Bar + Banana,before,snack,30-90 min,295,56.0,4.3,7.4,106.0,88.0,medium
+Toast + Honey,before,snack,30-90 min,130,30.0,1.9,0.8,131.0,4.0,fast
+Apple + Peanut Butter,before,full_meal,1.5-3 hours,189,28.6,4.1,8.5,75.0,156.0,medium
+Banana + PB Wrap,before,full_meal,1.5-3 hours,339,54.6,8.5,12.1,405.0,88.0,medium
+Toast + Avocado,before,full_meal,1.5-3 hours,146,17.0,2.8,8.1,279.3,37.0,slow
+Oatmeal + Apple + Cinnamon,before,full_meal,1.5-3 hours,219,45.2,5.3,2.7,1.3,279.3,medium
+PB&J on Toast,before,full_meal,1.5-3 hours,376,46.4,10.9,18.0,412.0,6.0,medium
+Rice + Chicken + Teriyaki,before,full_meal,3-4 hours,362,47.8,31.4,3.4,755.0,137.0,slow
+Boiled Potatoes + Salt,before,full_meal,1.5-3 hours,129,29.6,3.4,0.2,1175.6,104.0,medium
+Rice Cake + PB + Honey,before,snack,30-90 min,228,35.5,5.1,8.8,132.0,4.0,medium
+Pancakes + PB + Syrup,before,full_meal,3-4 hours,548,74.4,13.6,22.2,529.0,90.0,slow
+Smoothie: Banana + Oats + Milk + Honey,before,full_meal,1.5-3 hours,468,83.3,14.4,10.9,107.0,512.0,medium
+Baked Potato + Salt + Butter,before,full_meal,1.5-3 hours,197,37.0,4.3,4.2,1211.0,130.0,medium
+Trail Mix,before,full_meal,1.5-3 hours,173,16.0,5.0,11.0,46.0,2.0,slow
+Yogurt + Granola + Honey,before,full_meal,1.5-3 hours,344,52.2,11.6,10.7,180.0,204.0,medium
+Toast + Almond Butter + Banana,before,full_meal,1.5-3 hours,269,42.7,6.5,10.2,167.0,88.0,medium
+Yogurt + Mixed Berries,before,full_meal,1.5-3 hours,184,25.9,9.0,5.0,173.0,260.0,medium
+Pretzels + Banana,before,snack,30-90 min,213,50.0,4.1,1.4,386.0,88.0,fast
+Pancakes + Syrup + Banana,before,full_meal,1.5-3 hours,559,97.8,11.3,14.4,457.0,178.0,medium
+Toast + PB + Banana,before,full_meal,1.5-3 hours,265,43.3,6.7,9.4,204.0,88.0,medium
+Pop-Tarts + Banana,before,full_meal,1.5-3 hours,505,97.0,5.3,14.4,341.0,88.0,medium
+Graham Crackers + PB,before,snack,30-90 min,212,25.1,5.6,11.0,242.0,0.0,medium
+Rice Cake + Cream Cheese + Jam,before,snack,30-90 min,177,29.2,2.4,5.7,111.0,6.0,medium
+Yogurt + Granola,before,full_meal,1.5-3 hours,280,34.9,11.5,10.7,179.0,200.0,medium
+Rice Cake + Almond Butter + Banana,before,full_meal,1.5-3 hours,273,44.6,6.1,10.0,95.0,88.0,medium
+Rice Cake + PB + Banana,before,full_meal,1.5-3 hours,269,45.2,6.3,9.2,132.0,88.0,medium
+Toast + Butter + Honey,before,snack,30-90 min,166,30.0,1.9,4.8,163.0,4.0,medium
+Rice Cake + PB,before,snack,30-90 min,164,18.2,5.0,8.8,131.0,0.0,medium
+Bagel + Cream Cheese + Jam,before,full_meal,1.5-3 hours,382,67.6,12.0,6.6,515.0,6.0,medium
+Banana + Granola Bar,before,snack,30-90 min,295,56.0,4.3,7.4,106.0,88.0,medium
+Rice Cake + Honey,before,snack,30-90 min,134,31.9,1.5,0.6,59.0,4.0,fast
+Rice Cake + Nutella,before,snack,30-90 min,170,25.6,2.4,6.6,66.0,0.0,medium
+Bagel + Nutella,before,full_meal,1.5-3 hours,475,75.0,13.0,13.5,478.0,0.0,medium
+Dates + Pretzels,before,snack,30-90 min,306,77.0,4.0,1.0,385.0,15.0,fast
+Bagel + PB + Honey,before,full_meal,1.5-3 hours,433,73.9,14.7,9.7,536.0,4.0,medium
+Waffles + Nutella + Strawberries,before,full_meal,1.5-3 hours,317,48.3,5.6,12.3,433.0,96.0,medium
+Dates + Almond Butter,before,snack,30-90 min,296,57.0,4.6,9.0,36.0,15.0,medium
+Apple + Almond Butter,before,full_meal,1.5-3 hours,193,28.0,3.9,9.3,38.0,156.0,medium
+Rice Cake + PB + Jelly,before,snack,30-90 min,220,32.0,5.1,8.8,137.0,6.0,medium
+Pancakes + Syrup,before,full_meal,1.5-3 hours,454,70.8,10.0,14.0,456.0,90.0,medium
+Sweet Potato + Cinnamon + Honey,before,full_meal,1.5-3 hours,167,41.3,2.4,0.1,42.0,86.0,medium
+Toast + Peanut Butter,before,snack,30-90 min,160,16.3,5.4,9.0,203.0,0.0,medium
+Dried Mango + Pretzels,before,snack,30-90 min,236,54.0,3.8,1.5,429.0,2.0,fast
+Toast + PB + Honey,before,full_meal,1.5-3 hours,224,33.6,5.5,9.0,204.0,4.0,medium
+Turkey + Cheese Sandwich,before,full_meal,3-4 hours,337,28.1,25.8,12.3,1235.0,4.0,slow
+Banana (alone),before,top_up,< 30 min,105,27.0,1.3,0.4,1.0,88.0,fast
+Bagel + Peanut Butter,before,full_meal,1.5-3 hours,463,60.2,18.2,17.9,608.0,0.0,medium
+Smoothie: Mango + Banana + OJ,before,snack,30-90 min,266,65.5,3.7,1.2,4.0,375.0,fast
+Yogurt + Granola + Banana,before,full_meal,1.5-3 hours,385,61.9,12.8,11.1,180.0,288.0,medium
+Dates + Graham Crackers,before,snack,30-90 min,316,75.5,3.2,2.8,169.0,15.0,fast
+Watermelon (alone),before,top_up,< 30 min,92,23.0,1.8,0.4,4.0,278.0,fast
+Pop-Tarts,before,full_meal,1.5-3 hours,400,70.0,4.0,14.0,340.0,0.0,medium
+Yogurt + Granola + Strawberries,before,full_meal,1.5-3 hours,307,41.4,12.1,11.0,180.0,276.0,medium
+Banana (snack),before,snack,30-90 min,105,27.0,1.3,0.4,1.0,88.0,fast
+Rice + Banana (Allen Lim style),before,snack,30-90 min,311,72.0,5.6,0.8,148.3,213.0,fast
+Bagel + Cream Cheese,before,full_meal,1.5-3 hours,377,54.6,12.8,11.7,556.0,0.0,medium
+Oatmeal + Protein Powder + Banana,before,full_meal,3-4 hours,375,57.0,30.3,3.9,131.0,288.0,slow
+Rice + Sweet Potato,before,full_meal,1.5-3 hours,258,57.0,5.5,0.5,22.5,166.0,medium
+Yogurt + Granola + Blueberries,before,full_meal,1.5-3 hours,322,45.6,12.1,10.9,180.0,262.0,medium
+Orange Slices + Salt,before,top_up,< 30 min,62,15.4,1.2,0.2,145.3,113.0,fast
+PB&J Sandwich,before,full_meal,1.5-3 hours,376,46.4,10.9,18.0,412.0,6.0,medium
+Oatmeal + Mixed Berries + Honey,before,full_meal,1.5-3 hours,249,52.8,5.6,2.8,2.0,264.0,medium
+Smoothie: Banana + Protein Powder + Milk,before,full_meal,1.5-3 hours,374,42.0,33.3,9.4,236.0,308.0,slow
+Smoothie: Banana + Milk + Honey,before,snack,30-90 min,318,56.3,9.4,8.4,107.0,312.0,medium
+Smoothie: Banana + PB + Milk,before,full_meal,1.5-3 hours,348,42.6,12.9,16.6,179.0,308.0,medium
+Smoothie: Banana + Dates + Milk,before,full_meal,1.5-3 hours,386,75.0,10.1,8.4,106.0,318.0,medium
+Smoothie: Banana + Berries + Milk,before,snack,30-90 min,289,47.5,9.8,8.7,107.0,368.0,medium
+Cereal + Milk + Berries,before,full_meal,1.5-3 hours,284,44.5,10.5,8.3,306.0,280.0,medium
+Oatmeal + Maple Syrup,before,full_meal,1.5-3 hours,202,40.4,5.0,2.5,2.0,205.0,medium
+Toast + Cream Cheese + Jam,before,full_meal,1.5-3 hours,173,27.3,2.8,5.9,183.0,6.0,medium
+Cereal + Milk,before,full_meal,1.5-3 hours,249,36.0,10.0,8.0,305.0,220.0,medium
+Cereal + Milk + Banana,before,full_meal,1.5-3 hours,354,63.0,11.3,8.4,306.0,308.0,medium
+Toast + PB,before,full_meal,1.5-3 hours,160,16.3,5.4,9.0,203.0,0.0,medium
+Applesauce Pouch,before,top_up,< 30 min,42,11.0,0.2,0.0,3.0,77.0,fast
+Fig Bars,before,snack,30-90 min,200,38.0,3.0,6.0,120.0,8.0,fast
+Pretzels,before,top_up,< 30 min,108,23.0,2.8,1.0,385.0,0.0,fast
